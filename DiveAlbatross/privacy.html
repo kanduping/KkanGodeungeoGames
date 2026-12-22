@@ -26,7 +26,7 @@ a{color:#0b63c5}hr{margin:3em 0;border:0;border-top:2px solid #c5cedb}
 <tr><td>게임이 온라인에 접속할 때 자동으로 만들어지는 플레이어 번호, 연결된 플랫폼 계정 번호(Google Play 게임즈 또는 Steam)</td><td>로그인, 매칭, 순위표에서 같은 사람임을 알아보기</td><td>Unity Gaming Services, Google, Valve(Steam)</td></tr>
 <tr><td>표시 이름 (직접 정한 이름 또는 플랫폼 이름)</td><td>함께 하는 사람과 순위표에 표시</td><td>Unity Gaming Services</td></tr>
 <tr><td>점수, 시간, 거리 등 경기 기록과 함께 한 사람의 표시 이름</td><td>순위표</td><td>Unity Gaming Services</td></tr>
-<tr><td>IP 주소, 고른 매칭 지역, 연결 상태</td><td>매칭과 온라인 연결. 온라인 경기에서는 지연을 줄이려고 기기끼리 직접 연결을 시도하며, 이때 IP 주소가 같은 경기에 있는 사람의 기기에 전달되고, 내 주소를 확인하려고 Cloudflare와 Google의 주소 확인(STUN) 서버에도 전달됩니다</td><td>Unity Gaming Services, Valve(Steam), Cloudflare, Google, 함께 하는 사람의 기기</td></tr>
+<tr><td>IP 주소, 고른 매칭 지역, 연결 상태</td><td>매칭과 온라인 연결. 온라인 경기에서는 지연을 줄이려고 기기끼리 직접 연결을 시도하며, 이때 IP 주소가 같은 경기에 있는 사람의 기기에 전달되고, 내 주소와 인터넷 연결 상태를 확인하려고 Cloudflare와 Google의 주소 확인(STUN) 서버에도 전달됩니다</td><td>Unity Gaming Services, Valve(Steam), Cloudflare, Google, 함께 하는 사람의 기기</td></tr>
 <tr><td>게임 진행 (최고 기록, 스킨, 점수, 도전 과제)</td><td>기기를 바꾸거나 다시 설치했을 때 이어 하기</td><td>이용자의 기기, 이용자의 Google 계정(저장된 게임) 또는 Steam 클라우드</td></tr>
 <tr><td>광고 ID, IP 주소, 기기 정보, 광고 이용 기록 (Android만)</td><td>광고 표시, 부정 이용 방지, 광고 성과 측정</td><td>Google AdMob</td></tr>
 <tr><td>광고 제거 구매 내역 (Android만)</td><td>구매 확인과 복원. 카드 번호 등 결제 정보는 게임에 전달되지 않습니다</td><td>Google Play</td></tr>
@@ -66,7 +66,7 @@ a{color:#0b63c5}hr{margin:3em 0;border:0;border-top:2px solid #c5cedb}
 <tr><td>A player ID created automatically when the game goes online, and the linked platform account ID (Google Play Games or Steam)</td><td>Sign-in, matchmaking, recognizing you on leaderboards</td><td>Unity Gaming Services, Google, Valve (Steam)</td></tr>
 <tr><td>Display name (one you choose or your platform name)</td><td>Shown to people you play with and on leaderboards</td><td>Unity Gaming Services</td></tr>
 <tr><td>Results such as score, time and distance, and the display names of people you flew with</td><td>Leaderboards</td><td>Unity Gaming Services</td></tr>
-<tr><td>IP address, chosen matchmaking region, connection status</td><td>Matchmaking and online connections. To reduce delay in online matches, devices try to connect to each other directly. Your IP address is then shared with the devices of people in the same match, and with Cloudflare and Google address-lookup (STUN) servers, which tell your device its own address</td><td>Unity Gaming Services, Valve (Steam), Cloudflare, Google, devices of people you play with</td></tr>
+<tr><td>IP address, chosen matchmaking region, connection status</td><td>Matchmaking and online connections. To reduce delay in online matches, devices try to connect to each other directly. Your IP address is then shared with the devices of people in the same match, and with Cloudflare and Google address-lookup (STUN) servers, which tell your device its own address and whether it is still online</td><td>Unity Gaming Services, Valve (Steam), Cloudflare, Google, devices of people you play with</td></tr>
 <tr><td>Game progress (best records, skins, points, achievements)</td><td>Continuing on a new device or after reinstalling</td><td>Your device, your Google account (Saved Games) or Steam Cloud</td></tr>
 <tr><td>Advertising ID, IP address, device information, ad interactions (Android only)</td><td>Showing ads, preventing fraud, measuring ads</td><td>Google AdMob</td></tr>
 <tr><td>Record of the ad-removal purchase (Android only)</td><td>Confirming and restoring the purchase. The game never receives card or payment details</td><td>Google Play</td></tr>
